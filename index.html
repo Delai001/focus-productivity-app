@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" type="text/css" href="css/media.css">
+	<link rel="icon"  href="img/icon.png" type="image/png">
+	<title>FOCUS</title>
+</head>
+<body>
+
+
+	<header class="header">
+
+		<nav class="nav">
+
+			<img class="nav_img" src="img/icon.png">
+
+			<div class="list">
+			    <a class=" nav_link guides" href="#">Гайды</a>
+			    <a class=" nav_link experience" href="#">Мой опыт</a>
+			    <a class=" nav_link community" href="#">Сообщество</a>
+			    <a class=" nav_link author" href="#">Об авторе</a>
+			</div>
+
+          <div class="nav_button">
+          	<button class="nav_btn">Telegram</button>
+          </div>
+    <button class="burger">
+        <span ></span>
+        <span ></span>
+        <span ></span>
+    </button>
+		</nav>
+
+       <div class="nav_dropdown">
+
+          <div class="dropdown_container">
+
+          	<div class="dropdown_left">
+          		<button class="tab_btn" data-id='0' active>Введения дневника</button>
+          		<button class="tab_btn" data-id='1'>Как ставить цели?</button>
+          		<button class="tab_btn" data-id='2'>Распорядок дня</button>
+          		<button class="tab_btn" data-id='3'>Привычки</button>
+          	</div>
+
+
+          	<div class="dropdown_right">
+
+
+          		<div class="tab_content active">
+          		   <h3 class="guide_title">Рефлексия: как правильно вести дневник</h3>
+
+          		<div class="guide_steps">
+
+          			<label class="step_row">
+          				<input type="checkbox" class="step_checkbox" name="">
+          				<span class="step_text">1: Выгрузить из головы весь ментальный шум и тревожные мысли</span>
+          			</label>
+
+
+
+          			<label class="step_row">
+          				<input type="checkbox" class="step_checkbox" name="">
+          				<span class="step_text">2: Записать 3 главных достижения   за прошедший день</span>          				
+          			</label>
+
+
+
+          			<label class="step_row">
+          				<input type="checkbox" class="step_checkbox" name="">
+          				<span class="step_text">3: Сформулировать 1 главный вывод или урок, который удалось извлечь из ошибок</span>          				
+          			</label>
+
+          		
+
+
+          		  	<label class="step_row">
+          				<input type="checkbox" class="step_checkbox" name="">
+          				<span class="step_text">4: Записать фокус-фразу или ключевую задачу на завтрашний день</span>          				
+          			</label>	
+
+
+          		</div>
+          		</div>    
+
+
+
+          		<div class="tab_content">
+          		<h3 class="guide_title">Стратегия: от хаоса к четким целям</h3>
+
+          		<div class="guide_steps">
+
+          			<label class="step_row">
+          				<input type="checkbox" class="step_checkbox" name="">
+          				<span class="step_text">1: Сформулировать одну конкретную цель по SMART на ближайший месяц</span>
+          			</label>
+
+          			<label class="step_row">
+          				<input type="checkbox" class="step_checkbox" name="">
+          				<span class="step_text">2: Разбить большую цель на 4 маленьких подзадачи</span>          				
+          			</label>
+
+
+          			<label class="step_row">
+          				<input type="checkbox" class="step_checkbox" name="">
+          				<span class="step_text">3: Прописать главный критерий успеха — как именно я пойму, что цель достигнута?</span>          				
+          			</label>
+
+
+          			 <label class="step_row">
+          				<input type="checkbox" class="step_checkbox" name="">
+          				<span class="step_text">4: Записать первый простейший шаг, который можно сделать за  15 мин. </span>          				
+          			</label>
+
+
+          		</div>
+          		</div>  
+
+
+
+          		<div class="tab_content">
+          		<h3 class="guide_title">Тайм-менеджмент: собираем идеальный день</h3>
+
+          		<div class="guide_steps">
+
+          			<label class="step_row">
+          				<input type="checkbox" class="step_checkbox" name="">
+          				<span class="step_text">1: Зафиксировать время подъема, работы и отхода ко сну</span>
+          			</label>
+
+          			<label class="step_row">
+          				<input type="checkbox" class="step_checkbox" name="">
+          				<span class="step_text">2: Выделить 2 часа  фокуса утром на самую важную задачу без телефона</span>          				
+          			</label>          			
+
+          			<label class="step_row">
+          				<input type="checkbox" class="step_checkbox" name="">
+          				<span class="step_text">3: Заложить буферные зоны по 15-20 минут между делами на отдых и форс-мажоры</span>          				
+          			</label>          		
+
+          				<label class="step_row">
+          				<input type="checkbox" class="step_checkbox" name="">
+          				<span class="step_text">4: Внедрить вечерний ритуал цифрового детокса за 1 час до сна</span>          				
+          			</label>
+          		</div>
+          		</div>   
+
+
+
+          		<div class="tab_content">
+          		<h3 class="guide_title">Перепрошивка рутины: привычки за 21 день</h3>
+
+          		<div class="guide_steps">
+
+          			<label class="step_row">
+          				<input type="checkbox" class="step_checkbox" name="">
+          				<span class="step_text">1: Выбрать одну новую привычку и сократить её выполнение до 2 минут на старте</span>
+          			</label>
+
+          			<label class="step_row">
+          				<input type="checkbox" class="step_checkbox" name="">
+          				<span class="step_text">2: Найти для нее жесткий триггер (например: «сразу после того, как выпью утренний стакан воды»)</span>          				
+          			</label>          			
+
+          			<label class="step_row">
+          				<input type="checkbox" class="step_checkbox" name="">
+          				<span class="step_text">3: Подготовить пространство вокруг (положить книгу на подушку, поставить кроссовки у кровати)</span>          				
+          			</label>          			
+
+          			<label class="step_row">
+          				<input type="checkbox" class="step_checkbox" name="">
+          				<span class="step_text">4: Сделать чек-лист в блокноте и не разрывать цепочку дней выполнения</span>          				
+          			</label>
+
+
+          		</div>
+          		</div>
+          	</div>          	
+          </div>	
+        </div>
+
+
+
+<div class="nav_experience">
+
+    <div class="experience_container">
+
+            <div class="experience_left">
+            <button class="experience_btn active" data-id="0">Ранний подъем</button>
+            <button class="experience_btn" data-id="1">Цифровой детокс</button>
+            <button class="experience_btn" data-id="2">Отказ от сахара</button>
+            <button class="experience_btn" data-id="3">Распорядок дня</button>
+        </div>
+
+     
+        <div class="experience_right">
+
+          
+            <div class="experience_content active">
+                <h3 class="experience_title"> Подъем в 5 утра. Мой честный отзыв.</h3>
+                <div class="experience_steps">
+                    <label class="step_row">
+                        <input type="checkbox" class="step_checkbox">
+                        <span class="step_text">1: Первая неделя: эйфория, много времени, но к 14:00 мозг полностью отключается.</span>
+                    </label>
+                    <label class="step_row">
+                        <input type="checkbox" class="step_checkbox">
+                        <span class="step_text">2: Главная ошибка: я ложился спать в 12 ночи. Хронический недосып убил продуктивность.</span>
+                    </label>
+                    <label class="step_row">
+                        <input type="checkbox" class="step_checkbox">
+                        <span class="step_text">3: Важен не ранний подъем, а ранний отбой. Сон с 22:00 до 5:00 — идеальный баланс.</span>
+                    </label>
+                    <label class="step_row">
+                        <input type="checkbox" class="step_checkbox">
+                        <span class="step_text">4: Практика крутая, но только если у тебя жесткий режим сна.</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="experience_content">
+                <h3 class="experience_title"> 7 дней без социальных сетей и клипов</h3>
+                <div class="experience_steps">
+                    <label class="step_row">
+                        <input type="checkbox" class="step_checkbox">
+                        <span class="step_text">1: Первые 3 дня: дикая ломка, рука на автомате ищет телефон каждую свободную минуту.</span>
+                    </label>
+                    <label class="step_row">
+                        <input type="checkbox" class="step_checkbox">
+                        <span class="step_text">2: Инсайт: появилось около 3-4 часов «лишнего» времени в день, которое раньше уходило в никуда.</span>
+                    </label>
+                    <label class="step_row">
+                        <input type="checkbox" class="step_checkbox">
+                        <span class="step_text">3: Эффект: фокус внимания вырос х3, пропало чувство вечной тревоги и суеты в голове.</span>
+                    </label>
+                    <label class="step_row">
+                        <input type="checkbox" class="step_checkbox">
+                        <span class="step_text">4: Итог: Полностью удалять приложения не нужно. Достаточно поставить лимит 30 минут в день.</span>
+                    </label>
+                </div>
+            </div>
+
+           
+            <div class="experience_content">
+                <h3 class="experience_title">Месяц без сладкого. Стоило ли оно того?</h3>
+                <div class="experience_steps">
+                    <label class="step_row">
+                        <input type="checkbox" class="step_checkbox">
+                        <span class="step_text">1: Первая неделя: постоянное раздражение, еда кажется пресной и невкусной.</span>
+                    </label>
+                    <label class="step_row">
+                        <input type="checkbox" class="step_checkbox">
+                        <span class="step_text">2: Вторая неделя: вкусовые рецепторы очистились, обычное яблоко стало сладким как конфета.</span>
+                    </label>
+                    <label class="step_row">
+                        <input type="checkbox" class="step_checkbox">
+                        <span class="step_text">3: Результат: пропали резкие скачки усталости в течение дня, кожа стала заметно чище.</span>
+                    </label>
+                    <label class="step_row">
+                        <input type="checkbox" class="step_checkbox">
+                        <span class="step_text">4: Итог: Полный отказ — это стресс. Я просто убрал скрытый сахар (соусы, газировки).</span>
+                    </label>
+                </div>
+            </div>
+
+       
+            <div class="experience_content">
+                <h3 class="experience_title">Распорядок дня</h3>
+                <div class="experience_steps">
+                    <label class="step_row">
+                        <input type="checkbox" class="step_checkbox">
+                        <span class="step_text">1: Попытка расписать каждую минуту дня привела к панике при первом же срыве дедлайна.</span>
+                    </label>
+                    <label class="step_row">
+                        <input type="checkbox" class="step_checkbox">
+                        <span class="step_text">2: Мой вывод: планировать нужно блоки времени, а не конкретные минуты (метод тайм-боксинга).</span>
+                    </label>
+                    <label class="step_row">
+                        <input type="checkbox" class="step_checkbox">
+                        <span class="step_text">3: Эффект: когда у тебя есть железный блок для работы и такой же блок для отдыха, ты не выгораешь.</span>
+                    </label>
+                    <label class="step_row">
+                        <input type="checkbox" class="step_checkbox">
+                        <span class="step_text">4: Итог: Гибкий распорядок дня побеждает жесткий контроль. Оставляй воздух для жизни.</span>
+                    </label>
+                </div>
+            </div>
+
+        </div> 
+    </div>
+</div> 
+
+	</header>
+<div class="menu">
+
+ <div class="mobile_menu_inner">
+
+  <div class="mobile_nav">
+    <a class="a" href="#">Гайды</a>
+    <a class="a" href="#">Мой опыт</a>
+    <a class="a" href="#">Сообщество</a>
+    <a class="a" href="#">Об авторе</a>
+</div>
+
+     <div class="mobile_btn">
+        <button class="btn">Telegram</button>  
+       </div>
+       
+</div>
+</div>
+
+	<main class="main">
+
+		<section class="hero">
+
+			<div class="hero_content">
+
+				<div class="hero_info">
+					<h1 class="hero_title">Наведи порядок в целях и привычках.
+					 Без выгорания</h1>
+					<p class="hero_paragrah">Практические гайды, чек-листы и честный личный опыт. Пошаговые инструкции по ведению дневников, тайм-менеджменту и дисциплине, которые работают в реальной жизни.</p>
+
+					<div class="hero_button">
+						<button class="hero_btn">Изучить гайды</button>	
+					</div>
+
+				</div>
+
+				<div class="hero_img">
+                    <img class="hero_image" src="img/img1.jfif">
+                </div>
+
+			</div>
+
+ </section>
+
+
+<section class="skills">
+
+    <div class="skills_container">
+
+        <h3 class="skills_title">Чему ты научишься:</h3>
+
+        <div class="skills_box">
+
+            <div class="skills_card">
+                <div class="skills_image">📝</div>
+                <h4 class="skills_text">Анализ дня</h4>
+                <p class="skills_paragrah">Ведение дневника поможет понять, куда уходят твои ресурсы и время.</p>
+            </div>
+
+            <div class="skills_card">
+                <div class="skills_image">🧠</div>
+                <h4 class="skills_text">Фокус и концентрация</h4>
+                <p class="skills_paragrah">Научишься отключать информационный шум и работать глубоко.</p>                
+            </div>
+
+            <div class="skills_card">
+                <div class="skills_image">🔋</div>
+                <h4 class="skills_text">Дисциплина без выгорания</h4>
+                <p class="skills_paragrah">Выстроишь гибкий распорядок дня, где есть место и делам, и кайфу.</p>                
+            </div>
+
+            <div class="skills_card">
+                <div class="skills_image">🎯</div>
+                <h4 class="skills_text">Постановка целей</h4>
+                <p class="skills_paragrah">Сможешь раскладывать большие мечты на четкие задачи по SMART.</p>               
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="target">
+
+    <div class="target_container">
+
+        <h3 class="target_title">Для новичков в саморазвитии :</h3>
+
+        <div class="target_list">
+
+            <ol class="target_item__list">
+
+                <li class="target_item">
+                    <span class="target_span">🎯 1. Выбрать один вектор.</span>
+                    <p class="target_paragrah">Не хватайся за всё сразу. Найди сферу, где сейчас самый большой хаос, и начни внедрять изменения только туда.</p>
+                </li>
+
+    
+                <li class="target_item">
+                    <span class="target_span">🔇 2. Почистить инфошум.</span> 
+                    <p class="target_paragrah">Отпишись от каналов, которые давят «успешным успехом» и вызывают тревогу. Оставь только то, что дает чилл и реальный фокус.</p>                    
+                </li>     
+
+    
+                <li class="target_item">
+                    <span class="target_span">🪓 3. Дробить цели</span> 
+                    <p class="target_paragrah">Глобальная мечта пугает мозг и приводит к прокрастинации. Разрежь её на мелкие, тупые и понятные задачи на каждый день.</p>                   
+                </li>
+
+        
+                <li class="target_item">
+                     <span class="target_span">📅 4. Зафиксировать график</span>
+                    <p class="target_paragrah">Распредели время так, чтобы в сутках железно оставались буферные часы на полный отдых, тупняк и перезагрузку.</p>                   
+                </li>
+      
+                <li class="target_item">
+                    <span class="target_span">🔋 5. Дисциплина без выгорания.</span>  
+                    <p class="target_paragrah">Маленькие регулярные шаги в своем темпе в долгую бьют любые спринты на износ. Разреши себе ошибаться и двигайся дальше.</p>                    
+                </li>
+
+            </ol>
+
+        </div>
+    </div>
+</section>
+
+   <section  class="format">
+
+    <div class="format_sliders">
+
+    <div class="format_track">
+
+      <div class="format_conteiner active">
+
+    <h3 class="format_title">📚 50% — Выжимки</h3>
+    <p class="format_paragrah"> Тебе не нужно читать десятки книг по психологии и тайм-менеджменту. Я изучаю тонны материалов, фильтрую «воду» и делюсь только самыми сильными техниками и инсайтами, которые работают.</p>
+
+
+  </div>     
+
+
+  <div class="format_conteiner">
+
+    <h3 class="format_title">🔥 50% — Личный Опыт</h3>
+    <p class="format_paragrah">  Никакой сухой теории. Каждый совет, технику или привычку я сначала тестирую на себе. Честно рассказываю, с какими трудностями столкнулся, что реально внедрил в жизнь, а что оказалось пустышкой.</p>
+
+
+  </div>     
+
+
+
+
+</div>
+</div>
+
+
+  <div class="slayder">
+    <div class="dots active"></div>
+    <div class="dots"></div>
+    
+  </div>
+  
+
+</section>
+
+</main>
+
+
+
+<footer class="footer">
+    
+        <div class="footer_container">
+
+            <img class="footer_img" src="img/icon2.png">
+
+            <div class="footer_list">
+                <a class=" footer_link " href="#">Главная</a>
+                <a class=" footer_link " href="#">Обо мне</a>
+                <a class=" footer_link " href="#">Практики</a>
+                <a class=" footer_link " href="#">Контакты</a>
+            </div>
+
+          <div class="footer_socials">
+                <a href="#" class="social_icon">Telegram</a>
+          </div>
+        </div>
+
+        <div class="footer_bottom">
+    <p>© 2026 Саморазвитие. Все права защищены.</p>
+  </div>
+    </footer>
+
+
+<div class="overlay"> <div class="modal">
+    <h1>Hi my name is Abdul-Rahman</h1>
+    <p>I am frontend-developer and engaged in self-development</p>
+    <a class="link_contact"  href="#">Связаться со мной </a>
+    <button class="close">Close</button>
+</div></div>
+<script src="js/app.js"></script>
+</body>
+</html>
